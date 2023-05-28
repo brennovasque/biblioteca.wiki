@@ -1,16 +1,16 @@
-Projeto de Cadastro de Livros em uma Biblioteca com Django REST Framework
+# Projeto de Cadastro de Livros em uma Biblioteca com Django REST Framework
 
-GitHub: https://github.com/brennovasque/biblioteca
+GitHub: [GitHub](https://github.com/brennovasque/biblioteca)
 
-Introdução
+## Introdução
 
 O projeto consiste em uma aplicação desenvolvida em Python usando o framework Django, incluindo o Django REST Framework para a criação de APIs. Ele permite o cadastro de livros em uma biblioteca, juntamente com o registro de autores e gêneros dos livros. A aplicação oferece funcionalidades para adicionar, visualizar, atualizar e excluir livros, autores e gêneros, além de fornecer uma API para interações externas.
 
-Estrutura do Projeto
+## Estrutura do Projeto
 
 O projeto é composto por vários arquivos, incluindo os modelos (models.py) mencionados abaixo:
 
-Author
+### Author
 O modelo Author representa um autor de livro e possui os seguintes campos:
 
 firstName (CharField): O primeiro nome do autor (limite de 15 caracteres).
@@ -19,14 +19,14 @@ birthDate (DateField): A data de nascimento do autor (opcional).
 
 O modelo Author utiliza a classe Meta para definir a ordenação padrão dos registros por firstName. Além disso, é aplicada uma restrição de unicidade, garantindo que não haja dois autores com o mesmo nome completo (firstName + lastName). Caso essa restrição seja violada, uma mensagem de erro personalizada será exibida.
 
-Genre
+### Genre
 O modelo Genre representa um gênero de livro e possui o seguinte campo:
 
 name (CharField): O nome do gênero (limite de 30 caracteres).
 
 O modelo Genre utiliza a classe Meta para definir a ordenação padrão dos registros por name. Também é aplicada uma restrição de unicidade para o campo name, garantindo que não haja dois gêneros com o mesmo nome. Caso essa restrição seja violada, uma mensagem de erro personalizada será exibida.
 
-Book
+### Book
 O modelo Book representa um livro e possui os seguintes campos:
 
 name (CharField): O nome do livro (limite de 40 caracteres).
