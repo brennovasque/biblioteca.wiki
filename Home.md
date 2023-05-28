@@ -1,4 +1,4 @@
-Bem-vindo a Wiki da Biblioteca!
+# Bem-vindo a Wiki da Biblioteca!
 
 Por aqui você conseguirá descobrir e aprender todas as funcionalidades do Sistema. 
 Dentre elas: 
