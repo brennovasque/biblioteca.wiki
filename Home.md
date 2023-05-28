@@ -147,27 +147,27 @@ Resposta da Rota
 Quando a rota "/booklist/booksrent/" é acessada com uma solicitação HTTP GET, a resposta retornada contém uma lista de livros atualmente alugados na biblioteca. A lista é retornada em formato JSON, seguindo a estrutura definida no BooksSerializer. Cada livro na lista contém informações como o nome do livro, gênero, autor, número de páginas, data de publicação e status de aluguel.
 Exemplo de resposta em formato JSON:
 
-[
-    {
-        "id": 2,
-        "name": "Livro 2",
-        "genre": "Romance",
-        "author": "Autor 2",
-        "amountPages": 250,
-        "publicationDate": "2021-05-10",
-        "rent": true
-    },
-    {
-        "id": 5,
-        "name": "Livro 5",
-        "genre": "Suspense",
-        "author": "Autor 3",
-        "amountPages": 400,
-        "publicationDate": "2020-09-15",
-        "rent": true
-    },
-    ...
-]
+`[`
+    `{`
+        `"id": 2,`
+        `"name": "Livro 2",`
+        `"genre": "Romance",`
+        `"author": "Autor 2",`
+        `"amountPages": 250,`
+        `"publicationDate": "2021-05-10",`
+        `"rent": true`
+    `},`
+    `{`
+        `"id": 5,`
+        `"name": "Livro 5",`
+        `"genre": "Suspense",`
+        `"author": "Autor 3",`
+        `"amountPages": 400,`
+        `"publicationDate": "2020-09-15",`
+        `"rent": true`
+    `},`
+    `...`
+`]`
 Em ambos os endpoints das APIs, acessando via navegador (http://127.0.0.1:8080/), ao fim das páginas, o usuário também consegue adicionar livros à Biblioteca, colocar as informações necessárias e clicando no método “Post”:
  
  
@@ -175,8 +175,8 @@ Postman
 
 Para utilizar a API, você pode acessar os seguintes links no seu navegador ou em ferramentas como o Postman:
 
-•	Para obter a lista de todos os livros alugados, acesse: http://localhost:8080/booklist/booksrent
-•	Para obter a lista de todos os livros cadastrados na biblioteca, acesse: http://localhost:8080/booklist/books
+* Para obter a lista de todos os livros alugados, acesse: http://localhost:8080/booklist/booksrent
+* Para obter a lista de todos os livros cadastrados na biblioteca, acesse: http://localhost:8080/booklist/books
 
 Ao acessar esses links, você receberá a resposta contendo as informações relevantes conforme descrito na documentação. Certifique-se de que o ambiente esteja em execução para garantir o correto funcionamento da API.
 
